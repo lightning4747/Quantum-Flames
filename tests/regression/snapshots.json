@@ -1,0 +1,122 @@
+[
+  {
+    "name1": "Alice",
+    "name2": "Bob",
+    "tier": "Passers-by",
+    "score_pct": 20.38
+  },
+  {
+    "name1": "Eleanor",
+    "name2": "Theodore",
+    "tier": "Close Friends",
+    "score_pct": 75.36
+  },
+  {
+    "name1": "Sophia",
+    "name2": "James",
+    "tier": "Close Friends",
+    "score_pct": 79.56
+  },
+  {
+    "name1": "Luna",
+    "name2": "Orion",
+    "tier": "Passers-by",
+    "score_pct": 39.57
+  },
+  {
+    "name1": "Maya",
+    "name2": "Rohan",
+    "tier": "Passers-by",
+    "score_pct": 34.24
+  },
+  {
+    "name1": "Priya",
+    "name2": "Arjun",
+    "tier": "Soulmates",
+    "score_pct": 96.21
+  },
+  {
+    "name1": "Clara",
+    "name2": "Felix",
+    "tier": "Enemies",
+    "score_pct": 4.08
+  },
+  {
+    "name1": "Violet",
+    "name2": "Hugo",
+    "tier": "Close Friends",
+    "score_pct": 70.64
+  },
+  {
+    "name1": "Aurora",
+    "name2": "Leo",
+    "tier": "Lovers",
+    "score_pct": 92.08
+  },
+  {
+    "name1": "Nina",
+    "name2": "Marco",
+    "tier": "Lovers",
+    "score_pct": 94.88
+  },
+  {
+    "name1": "Grace",
+    "name2": "Henry",
+    "tier": "Close Friends",
+    "score_pct": 61.85
+  },
+  {
+    "name1": "Ivy",
+    "name2": "Jack",
+    "tier": "Enemies",
+    "score_pct": 4.7
+  },
+  {
+    "name1": "Kate",
+    "name2": "Liam",
+    "tier": "Close Friends",
+    "score_pct": 58.02
+  },
+  {
+    "name1": "Fiona",
+    "name2": "Ethan",
+    "tier": "Passers-by",
+    "score_pct": 21.19
+  },
+  {
+    "name1": "Diana",
+    "name2": "Carlos",
+    "tier": "Close Friends",
+    "score_pct": 50.76
+  },
+  {
+    "name1": "Wren",
+    "name2": "Nate",
+    "tier": "Enemies",
+    "score_pct": 7.71
+  },
+  {
+    "name1": "Zoe",
+    "name2": "Aiden",
+    "tier": "Enemies",
+    "score_pct": 13.24
+  },
+  {
+    "name1": "Rosa",
+    "name2": "Victor",
+    "tier": "Has a Chance",
+    "score_pct": 85.32
+  },
+  {
+    "name1": "Tara",
+    "name2": "Sam",
+    "tier": "Enemies",
+    "score_pct": 17.24
+  },
+  {
+    "name1": "Quinn",
+    "name2": "Uma",
+    "tier": "Enemies",
+    "score_pct": 19.55
+  }
+]
