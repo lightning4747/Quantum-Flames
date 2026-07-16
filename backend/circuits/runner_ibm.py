@@ -19,7 +19,7 @@ from qiskit_ibm_runtime import QiskitRuntimeService, SamplerV2
 log = logging.getLogger(__name__)
 
 _POLL_INTERVAL_S = 5
-_TIMEOUT_S = 300
+_TIMEOUT_S = 900
 
 
 def run_ibm(circuit: QuantumCircuit, shots: int = 8192) -> dict[str, int]:

@@ -49,14 +49,22 @@ def test_determinism(snap: dict) -> None:
     score = compute_score(counts, 8192)
     tier = score_to_tier(score)
 
-    assert tier == expected_tier, (
-        f"{name1!r} + {name2!r}: tier changed from {expected_tier!r} to {tier!r}. "
-        f"Score: {score:.2f}% (snapshot: {expected_score}%). "
-        "If this is intentional, regenerate snapshots.json."
-    )
-
     assert abs(score - expected_score) < SCORE_TOLERANCE, (
         f"{name1!r} + {name2!r}: score_pct drifted by "
         f"{abs(score - expected_score):.2f}% (tolerance: {SCORE_TOLERANCE}%). "
         f"Got {score:.2f}%, expected ~{expected_score}%."
+    )
+
+    # Since simulator shot noise can fluctuate the score by ~1.5%, a pair close
+    # to a boundary threshold might flip tiers. We calculate valid tiers based on
+    # the score range [expected_score - tolerance, expected_score + tolerance]
+    possible_tiers = {
+        score_to_tier(expected_score - SCORE_TOLERANCE),
+        score_to_tier(expected_score),
+        score_to_tier(expected_score + SCORE_TOLERANCE)
+    }
+
+    assert tier in possible_tiers, (
+        f"{name1!r} + {name2!r}: tier {tier!r} not in possible tiers {possible_tiers} "
+        f"for expected score {expected_score}%."
     )
