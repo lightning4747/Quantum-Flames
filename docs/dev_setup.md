@@ -16,7 +16,7 @@ This guide walks you through setting up both the FastAPI backend and React front
 
 1. **Navigate to the root directory**:
    ```bash
-   cd /path/to/sha
+   cd /path/to/
    ```
 
 2. **Create a virtual environment and activate it**:
